@@ -1,1 +1,2 @@
 Git and GitHub practice.
+A sample for Git practice.
